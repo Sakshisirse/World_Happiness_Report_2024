@@ -94,6 +94,12 @@ The dashboard enables users to explore country-wise, region-wise, and factor-bas
 * Social support and freedom strongly influence happiness levels
 * Economic development alone does not fully determine happiness
 
+* made by
+* Sakshi Sirse (MB25L31)
+* Sakshi Survase (MB25L32)
+* Roshni Mane (MB25L30)
+* Rohan Salukhe(MB25l29)
+
 
 
 ---
